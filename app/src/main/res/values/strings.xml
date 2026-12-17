@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">NOVA AI</string>
+    <string name="accessibility_description">Allows NOVA to interact with accessible screen content when enabled by the user.</string>
 </resources>
